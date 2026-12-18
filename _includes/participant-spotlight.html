@@ -1,7 +1,9 @@
 {% comment %}
 Participant spotlight shown beside "About": one avatar at a time with their quote in a
 speech bubble, moving on every few seconds (assets/js/avatar-spotlight.js; hidden
-without JavaScript). Reads page.participants, like participants.html.
+without JavaScript). Reads page.participants, like participants.html. Slides go in
+data order from a random start; a person with follows_previous: true is never the
+start, so a run of them always plays from the person listed just before them.
 {% endcomment %}
 {% assign participant_count = 0 %}
 {% for group in page.participants %}{% if group.people %}{% assign participant_count = participant_count | plus: group.people.size %}{% endif %}{% endfor %}
@@ -9,7 +11,7 @@ without JavaScript). Reads page.participants, like participants.html.
 <div class="avatar-spotlight" data-avatar-spotlight hidden>
   <ul class="avatar-spotlight__list" aria-live="off">
     {% for group in page.participants %}{% for person in group.people %}
-    <li class="avatar-spotlight__slide">
+    <li class="avatar-spotlight__slide"{% if person.follows_previous %} data-follows-previous{% endif %}>
       <img class="avatar-spotlight__photo" src="{{ person.photo | relative_url }}" alt="">
       <div class="avatar-spotlight__text">
         {% if person.quote %}<p class="avatar-spotlight__bubble{% if person.quote.size > 90 %} avatar-spotlight__bubble--long{% endif %}">{{ person.quote }}</p>{% endif %}
@@ -18,7 +20,11 @@ without JavaScript). Reads page.participants, like participants.html.
     </li>
     {% endfor %}{% endfor %}
   </ul>
-  <button type="button" class="avatar-spotlight__toggle" data-avatar-toggle hidden>Pause</button>
+  <div class="avatar-spotlight__controls" data-avatar-controls hidden>
+    <button type="button" class="avatar-spotlight__button" data-avatar-prev aria-label="Previous quote">&lsaquo; Prev</button>
+    <button type="button" class="avatar-spotlight__button" data-avatar-toggle>Pause</button>
+    <button type="button" class="avatar-spotlight__button" data-avatar-next aria-label="Next quote">Next &rsaquo;</button>
+  </div>
 </div>
 {% endif %}
 <script src="{{ '/assets/js/avatar-spotlight.js' | relative_url }}" defer></script>

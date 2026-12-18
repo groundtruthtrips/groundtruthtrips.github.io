@@ -1474,9 +1474,16 @@ button { font-family: inherit; }
   color: var(--color-text-muted);
 }
 
-.avatar-spotlight__toggle {
-  display: block;
-  margin: var(--space-2) 0 0 auto;
+.avatar-spotlight__controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-1);
+  margin-top: var(--space-2);
+}
+
+.avatar-spotlight__controls[hidden] { display: none; }
+
+.avatar-spotlight__button {
   padding: 0.2rem 0.7rem;
   font: inherit;
   font-size: 0.8rem;
@@ -1514,7 +1521,7 @@ button { font-family: inherit; }
     border-color: transparent transparent var(--color-surface);
   }
 
-  .avatar-spotlight__toggle { margin-right: auto; }
+  .avatar-spotlight__controls { justify-content: center; }
 }
 
 .participants__group {

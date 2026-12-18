@@ -43,7 +43,7 @@ local_partners:
     logo_alt: "Centre for Computing for Social Good and Philanthropy (CCSGP) logo"
     photo: "/assets/images/people/prabhu-natarajan.jpg"
 
-participants:   # avatars on the trip page; each person: name, photo (square works best), quote (a slogan, why they joined, what they got out of it…); staff: true lists them last, highlighted (caption: role, default 'Staff')
+participants:   # avatars on the trip page; each person: name, photo (square works best), quote (a slogan, why they joined, what they got out of it…); staff: true lists them last, highlighted (caption: role, default 'Staff'); follows_previous: true keeps the spotlight from starting on them, so they always come right after the person listed before them
   - group: "Politeknik Bintan Cakrawala"
     people:
       - name: "Tara Liya Nofiyani"
@@ -55,6 +55,18 @@ participants:   # avatars on the trip page; each person: name, photo (square wor
       - name: "Sabariah"
         photo: "/assets/images/people/sabariah.jpg"
         quote: "I am a student at Politeknik Bintan Cakrawala. I joined this activity to learn more about Bintan’s destinations, study wildlife conservation, and help develop tourism destinations in Bintan. I also want to gain new experiences and learn together with students from NUS."
+      - name: "Septiana Ramadhani"
+        photo: "/assets/images/people/septiana-ramadhani.jpg"
+        quote: "Learning to protect nature, caring for wildlife, and making a difference, one small step at a time."
+      - name: "uli"
+        photo: "/assets/images/people/uli.jpg"
+        quote: "Thank you for visiting PBC! It was so lovely meeting you all. You're such friendly and amazing people. I hope this isn't goodbye, and we can stay friends. Much love from PBC to NUS! 💗"
+      - name: "mona"
+        photo: "/assets/images/people/mona.jpg"
+        quote: "life like of stoicism"
+      - name: "Jutan Jordansyah"
+        photo: "/assets/images/people/jutan-jordansyah.jpg"
+        quote: "You all are very exciting and fun and I joined because I want to improve my English"
       - name: "Putri F. Army"
         staff: true
         photo: "/assets/images/people/putri-f-army.jpg"
@@ -67,9 +79,21 @@ participants:   # avatars on the trip page; each person: name, photo (square wor
       - name: "Kaung Pyae Htet"
         photo: "/assets/images/people/kaung-pyae-htet.jpg"
         quote: "I joined for the monkeys and monitor lizards, discovered mangrove kayaking, and left with muddy shoes, good memories, and bigger ideas for nature."
-      - name: "Theodora Lee"
+      - name: "Theodora Lee Bing Ting"
         photo: "/assets/images/people/theodora-lee.jpg"
-        quote: "Good food, great vibes, and fun people"
+        quote: "I almost drove into the Lagoon."
+      - name: "Charlene Lee"
+        photo: "/assets/images/people/charlene-lee.jpg"
+        quote: "I half drove into a longkang."
+        follows_previous: true
+      - name: "Li Simeng"
+        photo: "/assets/images/people/li-simeng.jpg"
+        quote: "I drove into the grass..."
+        follows_previous: true
+      - name: "Michelle Aurelia Yudianto"
+        photo: "/assets/images/people/michelle-aurelia-yudianto.jpg"
+        quote: "I survived the crashes..."
+        follows_previous: true
       - name: "Li Zuyi"
         photo: "/assets/images/people/li-zuyi.jpg"
         quote: "I joined this trip because I am interested in applying technical knowledge to practical local needs. In this trip, I enjoyed working with the stakeholders, discussing ideas and methodologies with my peers."

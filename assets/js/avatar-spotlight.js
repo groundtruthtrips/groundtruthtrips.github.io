@@ -4,15 +4,21 @@
 // reduced motion. Without JavaScript it stays hidden; the grid shows everyone.
 document.querySelectorAll("[data-avatar-spotlight]").forEach(function (spot) {
   var slides = spot.querySelectorAll(".avatar-spotlight__slide");
+  var controls = spot.querySelector("[data-avatar-controls]");
   var toggle = spot.querySelector("[data-avatar-toggle]");
-  // How long a slide stays: time to read its quote at a relaxed pace
-  // (about 15 characters a second) plus a moment for the photo.
+  // How long a slide stays: time to read its quote (about 20 characters a
+  // second) plus a moment for the photo.
   function delay(slide) {
     var bubble = slide.querySelector(".avatar-spotlight__bubble");
     var chars = bubble ? bubble.textContent.trim().length : 0;
-    return Math.min(16000, Math.max(4000, 2000 + chars * 65));
+    return Math.min(12000, Math.max(3000, 1500 + chars * 50));
   }
-  var current = Math.floor(Math.random() * slides.length);
+  // Start on a random slide, but never on one marked to follow the one before
+  // it (follows_previous: true in the participants data), so such a run is
+  // always seen from its first slide, in order.
+  var starts = Array.prototype.filter.call(slides, function (s) { return !s.hasAttribute("data-follows-previous"); });
+  var start = starts.length ? starts[Math.floor(Math.random() * starts.length)] : slides[0];
+  var current = Array.prototype.indexOf.call(slides, start);
   var paused = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var hovering = false;
   var timer = null;
@@ -39,7 +45,10 @@ document.querySelectorAll("[data-avatar-spotlight]").forEach(function (spot) {
 
   function label() { toggle.textContent = paused ? "Play" : "Pause"; }
   toggle.addEventListener("click", function () { paused = !paused; label(); schedule(); });
-  toggle.hidden = false;
+  // Previous/next step one slide and restart the timer, so the new quote gets its full time.
+  spot.querySelector("[data-avatar-prev]").addEventListener("click", function () { show(current - 1); schedule(); });
+  spot.querySelector("[data-avatar-next]").addEventListener("click", function () { show(current + 1); schedule(); });
+  controls.hidden = false;
   label();
 
   ["mouseenter", "focusin"].forEach(function (e) { spot.addEventListener(e, function () { hovering = true; schedule(); }); });
