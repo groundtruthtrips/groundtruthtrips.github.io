@@ -29,7 +29,9 @@ don't need to create one. Edit the `index.md` in your team's folder:
 | D'Bamboo Kamp | `projects/bintan-2026/dbamboo-kamp/` |
 
 You can change everything on it: the title, the card's description and image,
-and the suggested sections, which you can rewrite, rename or delete. You can
+and the suggested sections, which you can rewrite, rename or delete. Until
+your project is uploaded, its card photo is greyed out on the trip page:
+delete the `placeholder: true` line from the front matter when it is. You can
 also turn it into one of the other two kinds below.
 
 You never need to edit any other file: the card appears on the trip page

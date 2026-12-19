@@ -3,6 +3,7 @@ title: "Bintan Tourism Village"
 description: "Placeholder: the student project with Bintan's tourism villages. The team will replace this with a one-sentence summary."
 image: /assets/images/bintan/photos/pengudang-house.jpg
 trip: bintan-2026
+placeholder: true   # greys out the card photo on the trip page; delete this line once the project is uploaded
 ---
 
 <div class="project-note" markdown="1">

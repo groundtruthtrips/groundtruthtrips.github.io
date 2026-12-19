@@ -2,7 +2,7 @@
 {% capture image_src %}{% include project-image-src.html project=p %}{% endcapture %}
 {% assign is_external = false %}
 {% if p.external_url and p.external_url != "" %}{% assign is_external = true %}{% endif %}
-<article class="project-card">
+<article class="project-card{% if p.placeholder %} project-card--placeholder{% endif %}">
   <a class="project-card__link" href="{% if is_external %}{{ p.external_url | escape }}{% else %}{{ p.url | relative_url }}{% endif %}"{% if is_external %} target="_blank" rel="noopener noreferrer"{% endif %}>
     <div class="project-card__media{% if image_src == "" %} edition-card__media--placeholder{% endif %}"{% if image_src != "" %} style="background-image:url('{{ image_src }}');"{% endif %} aria-hidden="true"></div>
     <div class="project-card__body">
