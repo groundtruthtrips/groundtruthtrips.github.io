@@ -70,6 +70,12 @@ participants:   # avatars on the trip page; each person: name, photo (square wor
       - name: "Abid"
         photo: "/assets/images/people/abid.jpg"
         quote: "Collecting moments, not things. Grateful for the new perspectives, great company, and unforgettable memories from this trip. Stay curious, stay kind, and never stop exploring new horizons."
+      - name: "Anggun"
+        photo: "/assets/images/people/anggun.jpg"
+        quote: "Came for the trip, went home with a new family! ❤️ Charlene, Aswin, Jason, Dora, Michel, Simeng, Zuyi, Jia Yew, Ozzy, Gladwin & Prof. Manuel, love you all! Don't forget your Indonesian sister! HAHAHA. Until we meet again! 🇮🇩🇸🇬"
+      - name: "Meidina humaira"
+        photo: "/assets/images/people/meidina-humaira.jpg"
+        quote: "i love u NUS student"
       - name: "Putri F. Army"
         staff: true
         photo: "/assets/images/people/putri-f-army.jpg"
@@ -100,6 +106,9 @@ participants:   # avatars on the trip page; each person: name, photo (square wor
       - name: "Li Zuyi"
         photo: "/assets/images/people/li-zuyi.jpg"
         quote: "I joined this trip because I am interested in applying technical knowledge to practical local needs. In this trip, I enjoyed working with the stakeholders, discussing ideas and methodologies with my peers."
+      - name: "Jason Seah"
+        photo: "/assets/images/people/jason-seah.jpg"
+        quote: "musholla"
       - name: "Manuel Rigger"
         staff: true
         photo: "/assets/images/people/manuel-rigger.jpg"
