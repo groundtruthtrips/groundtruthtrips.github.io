@@ -109,6 +109,9 @@ participants:   # avatars on the trip page; each person: name, photo (square wor
       - name: "Jason Seah"
         photo: "/assets/images/people/jason-seah.jpg"
         quote: "musholla"
+      - name: "Aswin"
+        photo: "/assets/images/people/aswin.jpg"
+        quote: "They keep taking my bed…"
       - name: "Manuel Rigger"
         staff: true
         photo: "/assets/images/people/manuel-rigger.jpg"
