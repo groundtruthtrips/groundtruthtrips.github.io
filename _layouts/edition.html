@@ -65,6 +65,9 @@ layout: default
       <p class="edition-section__note">The projects that the NUS and Politeknik Bintan Cakrawala students created during the trip, together with local partners.</p>
       {% comment %}Student projects live in projects/<trip>/<project>/ (see projects/README.md).{% endcomment %}
       {% assign trip_projects = site.pages | where: "trip", page.slug | sort: "title" %}
+      {% comment %}Finished projects first, then those still marked placeholder: true.{% endcomment %}
+      {% assign unfinished_projects = trip_projects | where_exp: "p", "p.placeholder" %}
+      {% assign trip_projects = trip_projects | where_exp: "p", "p.placeholder != true" | concat: unfinished_projects %}
       {% if trip_projects.size > 0 %}
         <div class="projects-grid">
           {% for project in trip_projects %}

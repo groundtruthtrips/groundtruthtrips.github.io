@@ -3,7 +3,6 @@ title: "Rumah Batik Bintan: Learn, Design and Book Batik"
 description: "A batik studio's website, extended with a digital design canvas, a workshop guide and three languages, so visitors can learn the craft and the studio can keep the content up to date."
 image: /assets/images/bintan/photos/batik.jpg
 trip: bintan-2026
-placeholder: true   # greys out the card photo on the trip page; delete this line once the project is uploaded
 ---
 
 <link rel="stylesheet" href="style.css">
