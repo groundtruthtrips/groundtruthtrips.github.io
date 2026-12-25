@@ -112,6 +112,9 @@ participants:   # avatars on the trip page; each person: name, photo (square wor
       - name: "Aswin"
         photo: "/assets/images/people/aswin.jpg"
         quote: "They keep taking my bed…"
+      - name: "Gladwin Tan"
+        photo: "/assets/images/people/gladwin-tan.jpg"
+        quote: "Joined for the nature, left with a love for Bintan"
       - name: "Manuel Rigger"
         staff: true
         photo: "/assets/images/people/manuel-rigger.jpg"
