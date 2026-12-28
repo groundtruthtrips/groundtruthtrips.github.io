@@ -9,7 +9,7 @@ trip: bintan-2026
 
 ## Bintan Tourism Village
 
-*We collaborated with the head of Forkomdesitwa to create a centralised website of the places in Bintan Tourism Village to make information about them more accessible and reach more local and foriegn tourists*
+*We collaborated with the head of Forkomdeswitwa to create a centralised website of the places in Bintan Tourism Village to make information about them more accessible and reach more local and foreign tourists*
 
 ## The need
 
@@ -23,8 +23,7 @@ species of stingless bees and teaches visitors about them.
 What surprised us most was that most of these places belong to the same group,
 Forkomdeswita, short for *Forum Komunikasi Desa Wisata* (Tourism Village
 Communication Forum). It is an Indonesian community organisation that connects,
-mentors and promotes local tourism villages. We didn't know we had been visiting its members
-without knowing that it had existed. 
+mentors and promotes local tourism villages. We had been visiting its members without knowing that it existed. 
 
 That showed us where we could help. The places were already connected to each
 other, but visitors couldn't see that connection. One central website could
@@ -141,7 +140,7 @@ Indonesia, from signing in to fixing common problems.
 ## Where it stands
 
 By the end of the trip, the website was live with all six places in three
-languages and it costs nothing to host. We have also hand it over fully to the secretary
+languages and it costs nothing to host. We have also handed it over fully to the secretary
 of Forkomdeswita who is the owner of Rumah Batik Bintan. We have also created a guide on how to use the
 pages CMS to edit the website, 
 
