@@ -7,18 +7,16 @@ trip: bintan-2026
 
 <p><a class="button button--primary" href="https://bintantourismvillage.github.io/" target="_blank" rel="noopener noreferrer">Check Out Our Website &#8599;</a></p>
 
-## Bintan Tourism Village
-
-*We collaborated with the head of Forkomdeswitwa to create a centralised website of the places in Bintan Tourism Village to make information about them more accessible and reach more local and foreign tourists*
+*We collaborated with the head of Forkomdeswita to create a centralised website of the places in Bintan Tourism Village to make information about them more accessible and reach more local and foreign tourists*
 
 ## The need
 
-Bintan is a short ferry ride from Singapore, but many visitors never get beyond the resorts. These six places have plenty to offer, but someone planning a trip from abroad would struggle to find them. Information was scattered across different websites, and some only had instagram pages. A visitor who heard about one of them had no easy way to discover the other five.
+Bintan is a short ferry ride from Singapore, but many visitors never get beyond the resorts. These six places have plenty to offer, but someone planning a trip from abroad would struggle to find them. Information was scattered across different websites, and some only had Instagram pages. A visitor who heard about one of them had no easy way to discover the other five.
 
 This affects the hosts as much as the tourists because visitors will miss a side of Bintan
 that the resorts don't show, and the hosts miss out on visitors. Their
 conservation work also stays little known. For instance, in Pengudang, they take tourists to replant mangroves. In Madun Castle, Pak Madun has spent 20 years collecting rubbish from the beach and turning it into a castle. In Gudem Bee Farm, they keep seven
-species of stingless bees and teaches visitors about them.
+species of stingless bees and teach visitors about them.
 
 What surprised us most was that most of these places belong to the same group,
 Forkomdeswita, short for *Forum Komunikasi Desa Wisata* (Tourism Village
@@ -49,6 +47,15 @@ For this trip, we focused on the six places we had visited ourselves:
 **D'Camils Bamboo:** make a bamboo straw that you can keep using.
 
 **Madun Castle:** see what Pak Madun has built from 20 years of beach rubbish.
+
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:1.5rem 0">
+  <figure style="flex:1 1 150px;margin:0"><img src="photo-gudem.webp" alt="Close-up of the small round honey pots that stingless bees build inside their hive" loading="lazy" style="width:100%;border-radius:12px"><figcaption>Honey pots inside a hive at Gudem Bee Farm</figcaption></figure>
+  <figure style="flex:1 1 150px;margin:0"><img src="photo-kopi.webp" alt="Coffee beans roasting in a pan over a wood fire, with smoke rising" loading="lazy" style="width:100%;border-radius:12px"><figcaption>Roasting coffee over a fire at Kopi Sangit</figcaption></figure>
+  <figure style="flex:1 1 150px;margin:0"><img src="photo-batik.webp" alt="Brightly coloured batik cloths hanging on a line to dry inside the workshop" loading="lazy" style="width:100%;border-radius:12px"><figcaption>Batik drying at Rumah Batik Bintan</figcaption></figure>
+  <figure style="flex:1 1 150px;margin:0"><img src="photo-mangrove.webp" alt="A calm river winding through a tunnel of mangrove trees" loading="lazy" style="width:100%;border-radius:12px"><figcaption>The mangrove river in Pengudang</figcaption></figure>
+  <figure style="flex:1 1 150px;margin:0"><img src="photo-bamboo.webp" alt="A driftwood sign reading d’Camils bamboo, written in rope" loading="lazy" style="width:100%;border-radius:12px"><figcaption>The sign at D’Camils Bamboo</figcaption></figure>
+  <figure style="flex:1 1 150px;margin:0"><img src="photo-madun.webp" alt="A small hut built from driftwood and planks, decorated with a life ring and buoys found on the beach" loading="lazy" style="width:100%;border-radius:12px"><figcaption>A hut at Madun Castle</figcaption></figure>
+</div>
 
 The website introduces the places, but bookings stay with the hosts. 
 
@@ -142,7 +149,7 @@ Indonesia, from signing in to fixing common problems.
 By the end of the trip, the website was live with all six places in three
 languages and it costs nothing to host. We have also handed it over fully to the secretary
 of Forkomdeswita who is the owner of Rumah Batik Bintan. We have also created a guide on how to use the
-pages CMS to edit the website, 
+Pages CMS to edit the website.
 
 Our next step is to buy the domain bintantourismvillage.com so that it will be easier to remember and improve
 the credibility of the website. 
